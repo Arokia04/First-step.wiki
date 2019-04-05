@@ -1,4 +1,4 @@
-What is Structure in C? 
+# What is Structure in C? 
       Structure is a collection of variables (can be of different types) under a single name.
 For example: 
 You want to store information about a person: his/her name, citizenship number and salary. You can create different variables name, citNo and salary to store these information separately.
