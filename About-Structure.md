@@ -35,3 +35,27 @@ Here's how we create structure variables:
 ` } person1, person2, p[20];`
 In both cases, two variables person1, person2, and an array variable p having 20 elements of type struct Person are created.
 
+### Create structure variable
+When a structure is defined, it creates a user-defined type. However, no storage or memory is allocated. To allocate memory of a given structure type and work with it, we need to create variables.
+
+Here's how we create structure variables:
+`struct Person { char name[50]; int citNo; float salary; };`
+
+`int main() { struct Person person1, person2, p[20]; return 0; }`
+
+### Another way of creating a structure variable is:
+struct Person { char name[50]; int citNo; float salary; } person1, person2, p[20];
+
+In both cases, two variables person1, person2, and an array variable p having 20 elements of type struct Person are created.
+
+### How to Access members of a structure?
+There are two types of operators used for accessing members of a structure.
+
+1. Member operator(.)
+2. Structure pointer operator(->) 
+
+Suppose, you want to access salary of person2. Here's how you can do it:
+
+person2.salary
+
+
