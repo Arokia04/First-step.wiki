@@ -27,11 +27,11 @@ Here's how we create structure variables:
 
 ### Another way of creating a structure variable is:
 
-`### struct Person`
-`### {`
-`###     char name[50];`
-`###     int citNo;`
-`###     float salary;`
-`### } person1, person2, p[20];`
+` struct Person`
+` {`
+`    char name[50];`
+`    int citNo;`
+`    float salary;`
+` } person1, person2, p[20];`
 In both cases, two variables person1, person2, and an array variable p having 20 elements of type struct Person are created.
 
