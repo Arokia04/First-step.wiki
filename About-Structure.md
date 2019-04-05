@@ -7,7 +7,7 @@ What if you need to store information of more than one person? Now, you need to 
 
 A better approach would be to have a collection of all related information under a single name Person structure, and use it for every person.
 
-## Create structure variable
+Create structure variable
 When a structure is defined, it creates a user-defined type. However, no storage or memory is allocated. To allocate memory of a given structure type and work with it, we need to create variables. 
 
 Here's how we create structure variables:
@@ -24,12 +24,14 @@ Here's how we create structure variables:
     `struct Person person1, person2, p[20];`
     `return 0;`
 `}`
-`Another way of creating a structure variable is:`
 
-`struct Person`
-`{`
-    `char name[50];`
-    `int citNo;`
-    `float salary;`
-`} person1, person2, p[20];`
+### Another way of creating a structure variable is:
+
+`### struct Person`
+`### {`
+`###     char name[50];`
+`###     int citNo;`
+`###     float salary;`
+`### } person1, person2, p[20];`
 In both cases, two variables person1, person2, and an array variable p having 20 elements of type struct Person are created.
+
